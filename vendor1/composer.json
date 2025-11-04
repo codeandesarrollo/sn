@@ -1,0 +1,14 @@
+{
+    "require": {
+        "psliwa/php-pdf": "^1.2",
+        "setasign/fpdf": "^1.8",
+        "dompdf/dompdf": "^3.1",
+        "chillerlan/php-qrcode": "^5.0",
+        "phpcfdi/cfdi-sat-scraper": "^4.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
